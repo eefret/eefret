@@ -69,6 +69,48 @@ I'm a seasoned **Backend Engineering Lead** with over **15 years of experience**
   <a href="https://www.boot.dev/certificates/97942af8-36bb-496d-8a8c-587586c21963">
     <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/97942af8-36bb-496d-8a8c-587586c21963.jpeg?v=1746819260" height="150" alt="Back-end Developer Path"/>
   </a>
+  <a href="https://www.boot.dev/certificates/fd236691-7d18-4cb3-b47d-264fb2198119">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/fd236691-7d18-4cb3-b47d-264fb2198119.jpeg" height="150" alt="Learn SQL"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/e3459b6c-1bca-479f-82dd-7b49facfbdc8">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/e3459b6c-1bca-479f-82dd-7b49facfbdc8.jpeg" height="150" alt="Learn Object Oriented Programming in Python"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/484b20a4-f750-4d28-b1a8-fc7c56eebd76">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/484b20a4-f750-4d28-b1a8-fc7c56eebd76.jpeg" height="150" alt="Learn Memory Management in C"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/26a523f0-d1e7-47d0-a730-fd2431882b5a">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/26a523f0-d1e7-47d0-a730-fd2431882b5a.jpeg" height="150" alt="Learn Linux"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/b87d63b5-c758-4906-8455-2f3bf50b71d6">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/b87d63b5-c758-4906-8455-2f3bf50b71d6.jpeg" height="150" alt="Learn How to Find a Programming Job"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/d0e8bb17-67df-4af6-b550-2edc93530542">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/d0e8bb17-67df-4af6-b550-2edc93530542.jpeg" height="150" alt="Learn HTTP Servers in Go"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/d6a99d40-71f9-44e0-8e05-b0e2771eb361">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/d6a99d40-71f9-44e0-8e05-b0e2771eb361.jpeg" height="150" alt="Learn HTTP Clients in Go"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/9a9a63ca-3c63-419c-9d39-bfc6e5c56254">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/9a9a63ca-3c63-419c-9d39-bfc6e5c56254.jpeg" height="150" alt="Learn Go"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/06f3eca6-a807-4006-87f0-3b5006d144c4">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/06f3eca6-a807-4006-87f0-3b5006d144c4.jpeg" height="150" alt="Learn Git"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/1c7b3cb8-d6ee-4e19-9543-4f2734736b40">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/1c7b3cb8-d6ee-4e19-9543-4f2734736b40.jpeg" height="150" alt="Learn Functional Programming in Python"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/0538530d-e086-47bb-8361-06f214aad025">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/0538530d-e086-47bb-8361-06f214aad025.jpeg" height="150" alt="Learn File Servers and CDNs with S3 and CloudFront"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/73d0752b-1674-423d-886f-931880e28af9">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/73d0752b-1674-423d-886f-931880e28af9.jpeg" height="150" alt="Learn Docker"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/108bf5d6-1878-4798-a829-12884a6d65a9">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/108bf5d6-1878-4798-a829-12884a6d65a9.jpeg" height="150" alt="Learn Data Structures and Algorithms in Python"/>
+  </a>
+  <a href="https://www.boot.dev/certificates/0f9a8e0a-ef8a-40f8-b1b8-f1dbd04853e9">
+    <img src="https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/0f9a8e0a-ef8a-40f8-b1b8-f1dbd04853e9.jpeg" height="150" alt="Learn CI/CD with GitHub Actions, Docker and Go"/>
+  </a>
   <a href="https://www.credly.com/earner/earned/badge/bbd01f58-623c-43e5-8ed8-bb6468404389">
     <img src="https://images.credly.com/size/160x160/images/e50c657a-edd9-4c93-b1cf-2b6634b54abf/blob" height="150" alt="AWS Educate Introduction to Generative AI"/>
   </a>
